@@ -3,8 +3,8 @@
 ## General
 
 - App
-* - Header
-* - Main
+* Header
+* Main
 
 ## Session Form / Login Screen
 
