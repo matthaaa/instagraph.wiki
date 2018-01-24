@@ -1,7 +1,20 @@
 # Component Hierarchy
 
-## Login Screen
+## General
 
-***
+- Header
+- Main
 
-## Home Screen
+## Session Form / Login Screen
+
+
+
+## Dashboard / Home Screen
+
+## User Screen / Profile
+
+## Discover Feed
+
+## Search Results Screen
+
+## Edit Profile / Settings
