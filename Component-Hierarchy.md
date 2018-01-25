@@ -12,16 +12,12 @@
 * Login Form
 * Footer 
 
-![](https://www.dropbox.com/s/tu3iav78jq8taev/New%20Session%20View.png?dl=0)
-
 ## Dashboard / Home Screen
 
 * Post List View
 * User Header
 * Story List View
 * Mini Footer
-
-![](https://www.dropbox.com/s/tfzdu4jd5yzbbf1/Main%20Dashboard.png?dl=0)
 
 ## User Screen / Profile
 
