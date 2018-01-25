@@ -1,14 +1,15 @@
 # Instagraph Wiki
 
 ## Contents
-[Component Hierarchy](https://github.com/matthaaa/instagraph/wiki/Component-Hierarchy)
 
-[Database Schema](https://github.com/matthaaa/instagraph/wiki/Database-Schema)
+### [Component Hierarchy](https://github.com/matthaaa/instagraph/wiki/Component-Hierarchy)
 
-[MVP List](https://github.com/matthaaa/instagraph/wiki/MVP-List)
+### [Database Schema](https://github.com/matthaaa/instagraph/wiki/Database-Schema)
 
-[Routes](https://github.com/matthaaa/instagraph/wiki/Routes)
+### [MVP List](https://github.com/matthaaa/instagraph/wiki/MVP-List)
 
-[Sample State](https://github.com/matthaaa/instagraph/wiki/Sample-State)
+### [Routes](https://github.com/matthaaa/instagraph/wiki/Routes)
 
-[Wireframes](https://github.com/matthaaa/instagraph/wiki/Wireframes)
+### [Sample State](https://github.com/matthaaa/instagraph/wiki/Sample-State)
+
+### [Wireframes](https://github.com/matthaaa/instagraph/wiki/Wireframes)
