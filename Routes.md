@@ -1,10 +1,13 @@
 # HTML Routes
-* GET / StaticPagesController#root
+* `GET / StaticPagesController#root`
 
 # API Endpoints
 * Users
+    * ``GET 
 * Session
+    * ``
 * Posts
+    * ``
 * Comments
 * Follows
 * Likes
