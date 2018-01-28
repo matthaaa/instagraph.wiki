@@ -1,4 +1,4 @@
-# Instagraph Wiki
+# Instagraph Proposal
 
 ## Contents
 
