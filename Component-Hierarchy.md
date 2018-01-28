@@ -4,7 +4,7 @@
 
 ### App
 * `Header`
-* * Main
+ * Main
 
 ## Session Form / Login Screen
 
