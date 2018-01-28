@@ -3,8 +3,9 @@
 ## General
 
 * App
-  * `Header`
-  * Main
+  * `NavigationBar`
+  * `Main`
+    * All components will be nested here.
 
 ## Session Form / Login Screen
 
