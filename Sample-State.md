@@ -48,16 +48,22 @@
         id: 7,
         username: "matt",
         img_url: "http://source.matt-prof-pic.jpg"
+        following_ids: [5, 25]
+        followed_by_ids: [5]
       }
       5: {
         id: 5,
         username: "matt.ha.1993",
         img_url: "http://source.other-matt-prof-pic.jpg"
+        following_ids: [7, 25]
+        followed_by_ids: [7, 25]
       },
       25: {
         id: 25,
         username: "matthias",
         img_url: "http://source.matthias-prof-pic.jpg"
+        following_ids: [7]
+        followed_by_ids: [5]
       }
     }
   },
