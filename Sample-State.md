@@ -50,6 +50,7 @@
         img_url: "http://source.matt-prof-pic.jpg"
         following_ids: [5, 25]
         followed_by_ids: [5]
+        saved_post_ids: []
       }
       5: {
         id: 5,
@@ -57,6 +58,7 @@
         img_url: "http://source.other-matt-prof-pic.jpg"
         following_ids: [7, 25]
         followed_by_ids: [7, 25]
+        saved_post_ids: [2]
       },
       25: {
         id: 25,
@@ -64,6 +66,7 @@
         img_url: "http://source.matthias-prof-pic.jpg"
         following_ids: [7]
         followed_by_ids: [5]
+        saved_post_ids: [1, 2]
       }
     }
   },
