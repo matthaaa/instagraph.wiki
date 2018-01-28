@@ -28,11 +28,11 @@
     * `DELETE /api/likes` -> Unlike post or comment
 
 # Frontend Routes
-* /signin
-* /login
-* /:user_id
-* /posts/:post_id
-* /posts/new
-* /stories/:user_id
-* /explore
-* /explore/tags/:search_id 
+* `/signin`
+* `/login`
+* `/:user_id`
+* `/posts/:post_id`
+* `/posts/new`
+* `/stories/:user_id`
+* `/explore`
+* `/explore/tags/:search_id`
