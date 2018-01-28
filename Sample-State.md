@@ -8,7 +8,7 @@
         photo_url: "server/photo/1234.jpg"
         description: "tbt to the beach",
         author_id: 7,
-        likes: 122,
+        liked_id: [5, 25],
         current_user_likes: false
       },
       2: {
@@ -17,6 +17,7 @@
         description: "Wishing I was back in Prague <3",
         author_id: 5,
         likes: 124,
+        liked_id: [5, 7],
         current_user_likes: false
       },
     },
@@ -27,6 +28,8 @@
         likes: 1,
         author_id: 5,
         photo_id: 2,
+        comment_id: nil,
+        liked_id: [5, 25],
       }
       77: {
         id: 77,
@@ -34,6 +37,8 @@
         likes: 1,
         author_id: 25,
         photo_id: 2,
+        comment_id: 2,
+        liked_id: [5, 25],
       },
       50: {
         id: 50,
@@ -41,6 +46,8 @@
         likes: 1,
         author_id: 5,
         photo_id: 2,
+        comment_id: 2,
+        liked_id: [5, 25],
       }
     }
     users: {
@@ -51,6 +58,7 @@
         following_ids: [5, 25]
         followed_by_ids: [5]
         saved_post_ids: []
+        current_user_follows: false
       }
       5: {
         id: 5,
@@ -59,6 +67,7 @@
         following_ids: [7, 25]
         followed_by_ids: [7, 25]
         saved_post_ids: [2]
+        current_user_follows: false
       },
       25: {
         id: 25,
@@ -67,10 +76,12 @@
         following_ids: [7]
         followed_by_ids: [5]
         saved_post_ids: [1, 2]
+        current_user_follows: true
       }
     }
   },
   errors: {
+    general: ["Hmm, something went wrong. We're looking into it!"]
     login: ["Incorrect username/password combination"],
     photoForm: ["Description body cannot be blank"],
     commentForm: ["Comment body cannot be blank"],
