@@ -1,1 +1,1 @@
-![alt text](http:///Users/matt/Desktop/app_academy/full_stack_project/Mockups/Discover Screen.png)
+![alt text](/Mockups/Discover Screen.png)
