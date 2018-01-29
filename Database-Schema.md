@@ -91,6 +91,8 @@ belongs_to :followed_user
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
+### Associations
+
 ```
 belongs_to :user
 belongs_to :post
