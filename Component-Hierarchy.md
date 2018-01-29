@@ -17,13 +17,13 @@
 
 ## Session Form / Login Screen
 
-* SessionFormContainer, SessionForm
+* `SessionFormContainer`, `SessionForm`
   * Route: `/#/signin` and `/#/signup`
   * State: `errors.session`
 
 ## Dashboard / Home Screen
 
-* PostIndexContainer
+* `PostIndexContainer`
   * Route: `#/posts`
   * State: `posts`
 * Components:
@@ -38,7 +38,7 @@
 
 ## User Screen / Profile
 
-* UserShowContainer 
+* `UserShowContainer` 
   * Route: `#/users/:userId`
   * State: `users[:id]`, `posts`
 * `UserHeader`
@@ -49,7 +49,7 @@
 
 ## Discover Feed
 
-* UserIndexContainer, PostsIndexContainer
+* `UserIndexContainer`, `PostsIndexContainer`
   * Route: `#/posts`, `#/users`
   * State: `users`, `posts`
 * Components:
@@ -61,7 +61,7 @@
 
 ## Search Results Screen
 
-* PostsIndexContainer
+* `PostsIndexContainer`
   * Route: `#/posts`
   * State: `posts`
 * Components
@@ -70,7 +70,7 @@
 
 ## Edit Profile / Settings
 
-* UserEditContainer
+* `UserEditContainer`
   * Route: /#/users/:userId/edit
   * State: `users[:id]`
 * Components
