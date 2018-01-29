@@ -20,7 +20,6 @@ has_many :liked_posts
 has_many :saved_posts
 has_many :followed_users
 has_many :following_users
-
 ```
 
 # Posts
@@ -41,7 +40,6 @@ has_many :comments,
 has_many :user_likes
 has_many :user_saves
 belongs_to :user
-
 ```
 
 # Comments
@@ -64,7 +62,6 @@ has_many :user_likes
 belongs_to :post
 belongs_to :comment
 belongs_to :user
-
 ```
 
 # Follows
@@ -82,7 +79,6 @@ belongs_to :user
 ```
 belongs_to :follower
 belongs_to :followed_user
-
 ```
 
 # Likes
@@ -99,7 +95,6 @@ belongs_to :followed_user
 belongs_to :user
 belongs_to :post
 belongs_to :id
-
 ```
 
 
