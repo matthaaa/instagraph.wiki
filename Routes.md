@@ -34,4 +34,4 @@
 * `/posts/new`
 * `/stories/:user_id`
 * `/explore`
-* `/explore/tags/:search_id`
+
