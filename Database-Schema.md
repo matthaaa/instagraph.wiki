@@ -51,17 +51,14 @@ belongs_to :user
 | body              | string        | not null                  |
 | author_id         | string        | not null, indexed         |
 | post_id           | string        | not null, indexed         |
-| parent_comment_id | string        |                           |
 | created_at        | datetime      | not null                  |
 | updated_at        | datetime      | not null                  |
 
 ### Associations
 
 ```
-has_many :comments,
 has_many :user_likes
 belongs_to :post
-belongs_to :comment
 belongs_to :user
 ```
 
