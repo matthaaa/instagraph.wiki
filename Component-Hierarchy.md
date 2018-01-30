@@ -29,13 +29,10 @@
 * Components:
   * `PostListView`
     * Renders main feed of `Post`s
-  * `ProfileStoryView`
+  * `ProfileSidebarView`
     * `UserHeader`
       * Will be using boolean `main: false` to render main `UserHeader` in User Show screen
-    * `StoryListView`
     * `GeneralFooter`
-      * Will be using boolean `main: false` to render a small footer instead of main footer
-
 ## User Screen / Profile
 
 * `UserShowContainer` 
