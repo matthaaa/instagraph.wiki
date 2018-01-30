@@ -25,29 +25,20 @@
       2: {
         id: 2,
         body: "omg miss this",
-        likes: 1,
         author_id: 5,
         photo_id: 2,
-        comment_id: nil,
-        liked_id: [5, 25],
       }
       77: {
         id: 77,
         body: "are you talking to yourself",
-        likes: 1,
         author_id: 25,
         photo_id: 2,
-        comment_id: 2,
-        liked_id: [5, 25],
       },
       50: {
         id: 50,
         body: "lol a little bit",
-        likes: 1,
         author_id: 5,
         photo_id: 2,
-        comment_id: 2,
-        liked_id: [5, 25],
       }
     }
     users: {
