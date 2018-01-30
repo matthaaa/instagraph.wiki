@@ -3,7 +3,7 @@
 `TODO: Embed on Markdown`
 
 ### Main Dashboard
-![](https://www.dropbox.com/s/vumvndykkhqifwj/Main%20Dashboard.png?dl=0)
+![](https://www.dropbox.com/s/vumvndykkhqifwj/Main%20Dashboard.png)
 
 ### Discover Screen
 https://www.dropbox.com/s/x2kuyjmhpwsv9j3/Discover%20Screen.png?dl=0
