@@ -8,7 +8,7 @@ https://www.dropbox.com/s/vumvndykkhqifwj/Main%20Dashboard.png?dl=0
 ### Discover Screen
 https://www.dropbox.com/s/x2kuyjmhpwsv9j3/Discover%20Screen.png?dl=0
 
-### New Session View
+### New Session 
 https://www.dropbox.com/s/i0hj7d9fcokwi6c/New%20Session%20View.png?dl=0
 
 ### Profile Screen
