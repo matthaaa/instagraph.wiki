@@ -86,7 +86,6 @@ belongs_to :followed_user
 | --------------- |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
 | post_id         | string        | not null, indexed         |
-| comment_id      | string        | not null, indexed         |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
