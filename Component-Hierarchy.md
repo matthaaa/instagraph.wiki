@@ -27,9 +27,9 @@
   * Route: `#/posts`
   * State: `posts`
 * Components:
-  * `PostListView`
+  * `PostList`
     * Renders main feed of `Post`s
-  * `ProfileSidebarView`
+  * `ProfileSidebar`
     * `UserHeader`
       * Will be using boolean `main: false` to render main `UserHeader` in User Show screen
     * `GeneralFooter`
@@ -40,7 +40,7 @@
   * State: `users[:id]`, `posts`
 * `UserHeader`
   * Renders `User` information
-* `PostGridView`
+* `PostGrid`
   * Renders feed of user `Post`s
 * `Footer`
 
@@ -52,7 +52,7 @@
 * Components:
   * `DiscoverPeopleBar`
     * Renders people that user does not follow (will base on mutual follows)
-  * `PostsListView`
+  * `PostsList`
     * Will use `explore: true` boolean and `type: grid` boolean props to render trending posts in a grid view 
   * `Footer`
 
@@ -62,7 +62,7 @@
   * Route: `#/posts`
   * State: `posts`
 * Components
-  * `PostsListView`
+  * `PostsList`
   * `Footer`
 
 ## Edit Profile / Settings
