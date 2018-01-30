@@ -21,11 +21,10 @@
     * `DELETE /api/comments/:id` -> Delete comment
 * Follows
     * `POST /api/users/:id/follows` -> Follow user
-    * `DELETE /api/follows` -> Unfollow user
+    * `DELETE /api/users/:id/follows` -> Unfollow user
 * Likes
     * `POST /api/posts/:id/likes` -> Like a post
-    * `POST /api/comments/:id/likes` -> Like a comment
-    * `DELETE /api/likes` -> Unlike post or comment
+    * `DELETE /api/posts/:id/likes` -> Unlike post or comment
 
 # Frontend Routes
 * `/signin`
