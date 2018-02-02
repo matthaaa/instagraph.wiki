@@ -31,7 +31,6 @@ has_many :following_users
 | description     | string        |                           |
 | img_url         | string        | not null                  |
 | author_id       | string        | not null, indexed         |
-| post_id         | string        | not null, indexed         |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
